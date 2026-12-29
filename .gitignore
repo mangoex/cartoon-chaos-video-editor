@@ -1,0 +1,13 @@
+﻿*.mp4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.m4a
+*.tflite
+*.onnx
+frames/
+assets/
+__pycache__/
+*.pyc
+.DS_Store
